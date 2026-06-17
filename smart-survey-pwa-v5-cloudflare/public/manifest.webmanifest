@@ -1,0 +1,15 @@
+{
+  "name": "智慧調查表 PWA v5 Cloudflare Edition",
+  "short_name": "智慧調查",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5f7fb",
+  "theme_color": "#2563eb",
+  "icons": [
+    {
+      "src": "/assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

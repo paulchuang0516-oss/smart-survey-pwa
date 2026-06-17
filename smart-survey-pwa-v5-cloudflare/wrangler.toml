@@ -1,0 +1,8 @@
+name = "smart-survey-api"
+main = "worker/index.js"
+compatibility_date = "2025-12-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "smart-survey-db"
+database_id = "請部署 D1 後填入 database_id"
